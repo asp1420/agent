@@ -11,6 +11,10 @@ El sistema soporta respuestas en streaming, mantiene contexto en conversaciones 
 
 > Esta aplicación está diseñada de manera general para conectarse con bases de datos SQL o documentos tipo Markdown. Para dar funcionalidad y pruebas concretas, se ha configurado un contexto musical usando la base de datos de ejemplo Chinook, que contiene información sobre artistas, álbumes, canciones y registros de compras.
 
+## 🎬 Demo
+
+![Demo mostrando la interacción con el agente, consultas SQL y respuestas en streaming](./media/demo.gif)
+
 ## 🤖 Modelos de xAI
 
 Esta aplicación utiliza modelos de pago de **xAI** para su funcionamiento:
