@@ -1,0 +1,11 @@
+DOCUMENT_ADDED_SUCCESSFUL = 'Document Added Successfully!'
+PROPER_NOUNS_ADDED_SUCCESSFUL = 'Proper Nouns Added Successfully!'
+AUTH_TOKEN_SUCCESSFUL = 'Authentication Successful!'
+AUTH_SESSION_CLOSED_SUCCESSFUL = 'Session Closed Successfully!'
+AUTH_TOKEN_SENT = 'OTP Token sent to: {}'
+AUTH_TOKEN_REFRESHED_SUCCESSFUL = 'Token Refreshed Successfully!'
+SAVED_POPER_NOUNS_IN_DB = 'Proper nouns Saved in Vector Database.'
+SAVED_DOCUMENTS_IN_DB = 'Documents Saved in Vector Database.'
+FEEDBACK_ADDED_SUCCESSFUL = 'Feedback Added Successfully!'
+
+ALIVE = '🟢'

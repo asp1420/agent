@@ -1,0 +1,13 @@
+LOADING_LLM_CHAT = '🤖  Loading LLM Chat.'
+LOADING_EMBEDDING = '⚙️  Loading Embedding.'
+LOADED_EMBEDDING = '🟢  Loaded Embedding.'
+CLEAN_UP_MEMORY = '🧼  Cleaning memory after executing {}.'
+
+VECTORDB_UPDATED = '🟢  VectorStore updated. Stats: {}.'
+DATABASE_VERIFIED = '🟢  Database verified and accessible.'
+DATABASE_ENGINE_CREATED = '🔓  Database ({}) session created.'
+DATABASE_SESSION_CLOSED = '🔒  Database session closed.'
+DATABASE_OBTAINED_UNIQUE_VALUES = '  - Obtained {} unique values from {}.'
+FEEDBACK_ADDED = '🗣️  ({}) Feedback acknowledged.'
+AGENT_TOOL_RUNNING = '⚡  Running {} tool.'
+AGENT_TOOL_EXECUTION_TIME = '🟢  Done {} tool: execution time {} s ⌛.'
