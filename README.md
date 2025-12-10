@@ -1,104 +1,110 @@
-# Agente Conversacional
+- # Artificial Intelligence for Decision-Making: an Institutional Data Assistant for the Results-Based Management Directorate of Honduras"
+  
+  This project presents the base code implemented in the project *Artificial Intelligence for Decision-Making: an Institutional Data Assistant for the Results-Based Management Directorate of Honduras* supported by World Bank and Honduras Goverment.  
+- ## Team
+	* WB Project leader: Yolanda Martínez Mancilla
+	* WB PM: Enric Vall García
+	* WB Technical Consultants: E. Ulises Moya Sánchez, Abraham Sánchez, and Alejandro Zarate Macías
+	* HN leader:
+	* HN PM:
+	* HN Technical leader:
 
-## 📝 Descripción General
+- ## 📝 Overview
+  
+	### The Challenge
 
-Esta aplicación es un asistente de inteligencia artificial conversacional diseñado para interactuar con datos estructurados y no estructurados mediante lenguaje natural. El sistema incorpora sub-agentes especializados en diferentes tipos de consultas:
+    * Budget and Performance Information Access is Complex and Time-Consuming
+	* Data is fragmented across multiple systems and queries.
+	* Analyzing budget and performance requires specialized technical knowledge.
+	* Valuable time is lost searching for and consolidating information.  
+  
+        💡 We need a more intuitive and faster way to access these insights.
 
-- **Sub-agentes SQL**: Ejecutan consultas en bases de datos relacionales y retornan resultados precisos para datos estructurados
-- **Sub-agentes RAG (Retrieval-Augmented Generation)**: Generan respuestas contextualizadas recuperando información relevante de documentos y fuentes externas de conocimiento
+   ### Solution 
+   A conversational AI assistant designed to interact with structured and unstructured data using natural language.
+   
+   ### Benefits
+  
+  ✅ Responses based on official data sources (requires verification).  
+  🌐 Simplifies access - anyone can obtain insights without being a database expert.  
+  🖥️ Demand-ready, scalable infrastructure thanks to Kubernetes, ensuring availability.  
+  
+  
+  ### Multiagent system 
 
-El sistema soporta respuestas en streaming, mantiene contexto en conversaciones multi-turno y combina recuperación de datos en tiempo real con comprensión del lenguaje natural para ofrecer respuestas precisas y contextualizadas.
+  The system incorporates specialized sub-agents for different types of queries:  
+    - **SQL Sub-agents**: Execute queries on relational databases and return precise results for structured data.
+    - **RAG (Retrieval-Augmented Generation) Sub-agents**: Generate contextualized responses by retrieving relevant information from documents and external knowledge sources.
+  
+  The system supports streaming responses, maintains context in multi-turn conversations, and combines real-time data retrieval with natural language understanding to provide accurate and contextualized answers.  
+  
+  > This application is generally designed to connect to SQL databases or Markdown-like documents. To provide concrete functionality and for testing purposes, a music context has been configured using the sample Chinook database, which contains information about artists, albums, songs, and purchase records.  
+- ## 🎬 Demo
+  
+  ![Demo showing interaction with the agent, SQL queries, and streaming responses](./media/demo.gif)  
 
-> Esta aplicación está diseñada de manera general para conectarse con bases de datos SQL o documentos tipo Markdown. Para dar funcionalidad y pruebas concretas, se ha configurado un contexto musical usando la base de datos de ejemplo Chinook, que contiene información sobre artistas, álbumes, canciones y registros de compras.
 
-## 🎬 Demo
+<img width="627" height="423" alt="image" src="https://github.com/user-attachments/assets/7ac2a7ed-9ad8-48d3-a365-bc9e8fca91b8" />
 
-![Demo mostrando la interacción con el agente, consultas SQL y respuestas en streaming](./media/demo.gif)
 
-## 🤖 Modelos de xAI
-
-Esta aplicación utiliza modelos de pago de **xAI** para su funcionamiento:
-
-- **🧠 Asistente Principal y RAG**: `grok-4-fast-reasoning` - Modelo optimizado para razonamiento y generación de respuestas contextuales
-  - [Documentación oficial](https://docs.x.ai/docs/models/grok-4-fast-reasoning)
-
-- **💾 Agente SQL**: `grok-code-fast-1` - Modelo especializado en generación y ejecución de consultas SQL
-  - [Documentación oficial](https://docs.x.ai/docs/models/grok-code-fast-1)
-
-> **🔑 Requisito de API Key**: Estos modelos requieren una suscripción activa a xAI. Debes obtener una API key y configurarla en el archivo `.env` bajo el nombre `XAI_API_KEY`
-
-## ⚡ Funcionalidades Principales
-
-- **🔍 Sub-Agentes SQL**: Ejecución directa de consultas en bases de datos relacionales usando `grok-code-fast-1`
-- **📚 Sub-Agentes RAG**: Generación de respuestas basadas en documentos y fuentes externas de conocimiento usando `grok-4-fast-reasoning`
-- **🌊 Respuestas en Streaming**: Visualización de resultados en tiempo real durante la generación
-- **💾 Gestión de Contexto**: Memoria de conversación persistente para interacciones multi-turno
-- **🔧 Arquitectura Modular**: Diseño extensible para agregar nuevos sub-agentes y fuentes de datos
-
-> **💡 Nota**: Esta aplicación está diseñada para conectarse con bases de datos SQL o documentos Markdown. Para demostración y pruebas, se ha configurado un contexto musical utilizando la base de datos de ejemplo Chinook, que contiene información sobre artistas, álbumes, canciones y registros de compras.
-
-## 🛠️ Herramientas
-
-Para interactuar con el agente se proporciona una aplicación de terminal llamada `test.py` (ver sección de Uso Básico).
-
-## 📋 Requisitos
-
-### 🔧 Prerrequisitos del Sistema
+- ## 🤖 LLM Models
+  
+  This application could uses any LLM models for its operation. We recommend use a reasoning model  for the main agent and SQL agent to make the query.  
+-
+- **🔍 SQL Sub-Agents**: Direct execution of queries on relational databases
+- **📚 RAG Sub-Agents**: Generation of responses based on documents and external knowledge sources
+- **🌊 Streaming Responses**: Real-time visualization of results during generation.
+- **💾 Context Management**: Persistent conversation memory for multi-turn interactions.
+- **🔧 Modular Architecture**: Extensible design for adding new sub-agents and data sources.
+  
+  > **💡 Note**: This application is designed to connect to SQL databases or Markdown documents. For demonstration and testing, a music context has been configured using the sample Chinook database, which contains information about artists, albums, songs, and purchase records.  
+- ## 🛠️ Tools
+  
+  A terminal application called `test.py` is provided to interact with the agent (see the Basic Usage section).  
+- ## 📋 Requirements
+- ### 🔧 System Prerequisites
 - Docker
 - Git LFS
-- **Cuenta activa en xAI con API key válida**
-
-### 🔑 Configuración de API Key
-Crear un archivo `.env` con la siguiente variable:
-```
-XAI_API_KEY=tu_api_key
-```
-
-### 📦 Dependencias para test.py
+- **Active a valid API key.**
+- ### 🔑 API Key Configuration
+  Create a `.env` file with the following variable:  
+  ```
+  XAI_API_KEY=your_api_key_here
+  ```
+- ### 📦 Dependencies for test.py
 - `httpx`
 - `rich`
 - `prompt_toolkit`
-
-## 🚀 Uso Básico
-
-### 1. 🏗️ Construcción de la Imagen Docker
-
-Ejecutar el siguiente comando para construir la imagen Docker:
-
-```bash
-docker build -t agente agent/
-```
-
-### 2. 🐳 Ejecución del Contenedor
-
-Iniciar el contenedor con el siguiente comando:
-
-```bash
-docker run --rm -p 8000:8000 --env-file .env --name api agente
-```
-
-### 3. 💬 Interacción con el Agente
-
-La aplicación incluye una interfaz de terminal que permite comunicarse con la REST API. Para utilizarla:
-
-```bash
-python test.py
-```
-
-## 📜 Licencia
-
-Este proyecto está bajo la Licencia MIT - consulta el archivo [LICENSE](./LICENSE) para más detalles.
-
-## 🙏 Agradecimientos
-
-### 🧠 Frameworks de IA y Machine Learning
+- ## 🚀 Basic Usage
+- ### 1. 🏗️ Building the Docker Image
+  
+  Run the following command to build the Docker image:  
+  
+  ```bash
+  docker build -t agente agent/
+  ```
+- ### 2. 🐳 Running the Container
+  
+  Start the container with the following command:  
+  
+  ```bash
+  docker run --rm -p 8000:8000 --env-file .env --name api agente
+  ```
+- ### 3. 💬 Interacting with the Agent
+  
+  The application includes a terminal interface that allows communication with the REST API. To use it:  
+  
+  ```bash
+  python test.py
+  ```
+- ## 📜 License
+  
+  This project is under the MIT License - see the [LICENSE](./LICENSE) file for details.  
+- ## 🙏 Acknowledgments
+- ### 🧠 AI and Machine Learning Frameworks
 - [Hugging Face](https://huggingface.co/)
 - [LangChain](https://www.langchain.com/)
 - [LangGraph](https://www.langchain.com/langgraph)
 - [FAISS](https://faiss.ai/)
-
-### 🌐 Framework Web
+- ### 🌐 Web Framework
 - [FastAPI](https://fastapi.tiangolo.com/)
-
-### 🤖 Proveedor de Modelos
-- [xAI](https://x.ai/) por proporcionar los modelos Grok utilizados en esta aplicación
