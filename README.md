@@ -3,17 +3,17 @@
   This project presents the base code implemented in the project *Artificial Intelligence for Decision-Making: an Institutional Data Assistant for the Results-Based Management Directorate of Honduras* supported by World Bank and Honduras Goverment.  
 - ## Team
 	* WB Project leader: Yolanda Martínez Mancilla
-	* WB PM: Enric Vall García
+	* WB PM: Enric Vall Garcia
 	* WB Technical Consultants: E. Ulises Moya Sánchez, Abraham Sánchez, and Alejandro Zarate Macías
-	* HN leader:
-	* HN PM:
-	* HN Technical leader:
+	* HN leader: Marcio Sierra Discua
+	* HN PM: Ángel Paz
+	* HN Technical leader: Braulio Rodríguez
 
 - ## 📝 Overview
   
 	### The Challenge
 
-    * Budget and Performance Information Access is Complex and Time-Consuming
+    * Budget and Performance Information Access is Complex.
 	* Data is fragmented across multiple systems and queries.
 	* Analyzing budget and performance requires specialized technical knowledge.
 	* Valuable time is lost searching for and consolidating information.  
@@ -25,7 +25,7 @@
    
    ### Benefits
   
-  ✅ Responses based on official data sources (requires verification).  
+  ✅ Responses based on official data sources.  
   🌐 Simplifies access - anyone can obtain insights without being a database expert.  
   🖥️ Demand-ready, scalable infrastructure thanks to Kubernetes, ensuring availability.  
   
@@ -100,7 +100,7 @@
 - ## 📜 License
   
   This project is under the MIT License - see the [LICENSE](./LICENSE) file for details.  
-- ## 🙏 Acknowledgments
+
 - ### 🧠 AI and Machine Learning Frameworks
 - [Hugging Face](https://huggingface.co/)
 - [LangChain](https://www.langchain.com/)
